@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: to-do
+  datasource:
+    url: jdbc:postgresql://localhost:5432/banco_todo
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: none
+    defer-datasource-initialization: true
+  sql:
+    init:
+      mode: always
